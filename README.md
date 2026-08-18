@@ -5,7 +5,7 @@
   <samp>
     Hi, I'm Zubaer! 👋 <br>
     🔥 Software Developer grinding hard to make something cool  <br>
-    :sparkles: Favorite Tech: JavaScript, Node.js, Laravel, WordPress, React, Typescript, Python, Django, Java ... <br>
+    :sparkles: Favorite Tech: LLMs & RAG (OpenAI · Anthropic · LangChain), Python, Django, React, Node.js, TypeScript, Laravel, WordPress, Java ... <br>
     :email:	zubaerahammed223@gmail.com <br>
     :art: Portfolio: https://www.linkedin.com/in/zubaerahammed/ <br>
                 Certifications & Badges: https://www.credly.com/users/md-zubaer-ahammed/<br>
