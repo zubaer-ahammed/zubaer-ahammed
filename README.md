@@ -8,7 +8,7 @@
 
 - **[ZubLMS](https://zublms.com)**: corporate learning platform. Go modular monolith, React + TypeScript, PostgreSQL, OIDC single sign-on, Model Context Protocol (MCP) integration.
 - **[Compilers.zubaer](https://compilers.zubaer.com)**: online compilers with a step-by-step debugger. Next.js, Monaco, sandboxed execution, formatters compiled to WebAssembly.
-- **[Zubaer Tools](https://tools.zubaer.com)**: 59 free browser tools for images, PDFs and networking that keep files on your device, with on-device AI (ONNX Runtime Web) and Python in the browser (Pyodide).
+- **[Zubaer Tools](https://tools.zubaer.com)**: 114 free browser tools for photos, PDFs, websites and networking; the file tools never upload anything, with on-device AI (ONNX Runtime Web) and Python in the browser (Pyodide).
 - **[ZubQuant](https://github.com/zubaer-ahammed/zubquant)**: zero-dependency post-quantum cryptography SDK (NIST FIPS 203 ML-KEM, FIPS 204 ML-DSA, X-Wing) for [TypeScript](https://www.npmjs.com/package/zubquant), [PHP](https://github.com/zubaer-ahammed/zubquant-php) and [Laravel](https://github.com/zubaer-ahammed/laravel-zubquant).
 - **[30+ Android apps](https://zubaer.com/apps)**: Kotlin and Jetpack Compose, including developer and learning tools.
 
